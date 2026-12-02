@@ -1,0 +1,33 @@
+name: Problem report
+description: Something didn't work as expected in the test build.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never include real patient information.** This is a test build for demo data only.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings & Data → About (e.g. 2.0.0-beta.1 (abc1234))
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and computer
+      description: e.g. Edge on a hospital Windows 11 PC at 1366×768
+  - type: dropdown
+    id: input
+    attributes:
+      label: How were you using it?
+      options:
+        - Mouse
+        - Keyboard only
+        - Screen reader
+        - Mixed
